@@ -1,0 +1,15 @@
+[package]
+name = "pdf2xlsx"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = { version = "0.37", features = ["glow", "wgpu"] }
+rfd = "0.18"
+pdfium-render = "0.9"
+rust_xlsxwriter = "0.104"
+image = { version = "0.25", default-features = false, features = ["png"] }
+
+[profile.release]
+opt-level = 2
+strip = true

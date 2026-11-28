@@ -1,0 +1,4 @@
+/target
+/third_party/pdfium/include/
+/third_party/pdfium/lib/
+*.tgz
